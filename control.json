@@ -1,7 +1,1 @@
-{
-  "paired": false,
-  "codeHash": "",
-  "exitPasswordHash": "",
-  "limits": [],
-  "updatedAt": 0
-}
+{"paired":false,"codeHash":"","exitPasswordHash":"94edf28c6d6da38fd35d7ad53e485307f89fbeaf120485c8d17a43f323deee71","limits":[{"name":"抖音","package":"com.ss.android.ugc.aweme","dailyMinutes":3}],"updatedAt":1798367814600}
