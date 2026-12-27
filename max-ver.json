@@ -1,11 +1,10 @@
 {
-  "versionCode": 6,
-  "versionName": "0.6",
-  "url": "https://api.github.com/repos/ZhangYichen-max/zyc-content/contents/SkyOS-GUMI-v0.6.apk",
+  "versionCode": 7,
+  "versionName": "0.7",
+  "url": "https://api.github.com/repos/ZhangYichen-max/zyc-content/contents/SkyOS-GUMI-v0.7.apk",
   "changelog": [
-    "新增家长管控：SkyOS Remote 生成管控码配对",
-    "按包名设每日限额，超时图标变灰不可用",
-    "退出 SkyOS 需要退出密码（Remote 可远程改）",
-    "自启动 + 前台保活，配置 60 秒轮询即时生效"
+    "新增悬浮窗提醒：限额应用剩 5 分钟黄色预警",
+    "超时后屏幕上方持续显示警告",
+    "需在 SkyOS 设置里开一次「悬浮窗权限」"
   ]
 }
