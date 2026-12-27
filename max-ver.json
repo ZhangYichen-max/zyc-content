@@ -1,5 +1,11 @@
 {
-  "versionCode": 5,
-  "versionName": "0.5",
-  "url": "https://api.github.com/repos/ZhangYichen-max/zyc-content/contents/SkyOS-GUMI-v0.5.apk"
+  "versionCode": 6,
+  "versionName": "0.6",
+  "url": "https://api.github.com/repos/ZhangYichen-max/zyc-content/contents/SkyOS-GUMI-v0.6.apk",
+  "changelog": [
+    "新增家长管控：SkyOS Remote 生成管控码配对",
+    "按包名设每日限额，超时图标变灰不可用",
+    "退出 SkyOS 需要退出密码（Remote 可远程改）",
+    "自启动 + 前台保活，配置 60 秒轮询即时生效"
+  ]
 }
